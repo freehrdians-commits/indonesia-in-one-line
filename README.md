@@ -16,12 +16,12 @@ reader wants to visit.
 ## The line
 
 > At sunrise the mist lifts off Lake Toba and a fisherman's boat cuts
-> a silver line across the water while clove smoke curls from the
-> shore — come see the morning Indonesia wakes up to, before the rest
-> of the world finds it.
+> a silver line across the water while clove smoke and grilled fish
+> drift from the shore — come see the morning Indonesia wakes up to,
+> before the rest of the world finds it.
 
-222 characters. One concrete scene a reader can see and smell — a
-Toba sunrise, a boat, clove smoke — instead of a stack of adjectives,
+239 characters. One concrete scene a reader can see, smell and taste — a
+Toba sunrise, a boat, clove smoke and grilled fish — instead of a stack of adjectives,
 with the booking nudge built into the last clause.
 
 ## Program

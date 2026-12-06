@@ -12,9 +12,9 @@ import os
 
 LINE = (
     "At sunrise the mist lifts off Lake Toba and a fisherman's boat cuts "
-    "a silver line across the water while clove smoke curls from the shore "
-    "\u2014 come see the morning Indonesia wakes up to, before the rest of "
-    "the world finds it."
+    "a silver line across the water while clove smoke and grilled fish "
+    "drift from the shore \u2014 come see the morning Indonesia wakes up to, "
+    "before the rest of the world finds it."
 )
 
 
